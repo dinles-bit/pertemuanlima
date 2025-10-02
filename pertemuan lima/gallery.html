@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Galeri</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; }
+        nav a { margin: 0 10px; text-decoration: none; color: blue; }
+        nav { margin-bottom: 20px; }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+        .gallery img {
+            width: 200px;
+            height: 150px;
+            object-fit: cover;
+            border: 2px solid #555;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Galeri</h1>
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="profil.html">Profil</a> |
+        <a href="about.html">About</a> |
+        <a href="galeri.html">Galeri</a> |
+        <a href="kontak.html">Kontak</a>
+    </nav>
+
+    <div class="gallery">
+        <h3>Foto-foto SMA</h3>
+        <img src="foto1.jpg.jpeg" alt="Foto 1">
+        <img src="foto2.jpg.jpeg" alt="Foto 2">
+        <img src="foto3.jpg.jpeg" alt="Foto 3">
+        <img src="foto4.jpg.jpeg" alt="Foto 4">
+        <video controls>
+            <source src="videosisfor.mp4" type="video/mp4">
+            Browser Anda tidak mendukung tag video.
+        </video>
+    </div>
+</body>
+</html>
